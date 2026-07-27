@@ -1,0 +1,111 @@
+# ==================================================
+# Secrets and environment variables
+# ==================================================
+.env
+.env.*
+!.env.example
+
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# ==================================================
+# Python virtual environments
+# ==================================================
+.venv/
+venv/
+env/
+ENV/
+
+backend/.venv/
+backend/venv/
+
+# ==================================================
+# Python caches and generated files
+# ==================================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==================================================
+# Python packaging
+# ==================================================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==================================================
+# Uploaded documents and temporary files
+# ==================================================
+uploads/
+backend/uploads/
+documents/
+backend/documents/
+temp/
+tmp/
+backend/temp/
+backend/tmp/
+
+# PDF input files
+*.pdf
+
+# ==================================================
+# Local databases
+# ==================================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==================================================
+# Logs
+# ==================================================
+*.log
+logs/
+
+# ==================================================
+# Machine-learning and model caches
+# ==================================================
+.cache/
+huggingface/
+sentence_transformers/
+models/
+
+# ==================================================
+# Ollama local data
+# ==================================================
+.ollama/
+
+# ==================================================
+# Frontend dependencies and builds
+# ==================================================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/.vite/
+
+# ==================================================
+# IDE and editor settings
+# ==================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==================================================
+# Operating-system files
+# ==================================================
+.DS_Store
+Thumbs.db
+desktop.ini
